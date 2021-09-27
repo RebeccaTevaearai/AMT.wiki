@@ -1,3 +1,3 @@
 # Microsft Teams
-- Tous les membres de l'équipe possède l'application.
+- Tous les membres de l'équipe possèdent et connaissent l'application.
 - Le Scrum master possède l'application.
