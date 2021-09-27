@@ -1,9 +1,10 @@
 # Couche métier
 
 ## Définition
-Un modèle métier est un patron de conception utilisé pour respecter les règles de traitement propres à un métier. 
-Ce modèle définit des tâches (méthodes), où chaque tâche est spécifique, précise et répond à la solution d'une demande métier (besoin).
+- Un modèle métier est un patron de conception utilisé pour respecter les règles de traitement propres à un métier. 
+Ce modèle définit des tâches, où chaque tâche est précise et répond à la solution d'une demande métier (besoin).
 
+- La classe métier regroupe donc des traitements qui lui sont spécifiques et qui répondent à ses besoins (méthodes).
 Un objet métier (Business Object) est une instance d'une classe métier.  
 
 ## Nommage
