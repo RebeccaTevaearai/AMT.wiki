@@ -3,3 +3,6 @@
 - Le Scrum master possède l'application.
 - Outil professionnel
 - Permet le travail à distance
+# Scrum
+[Scrum Guide](https://scrumguides.org/scrum-guide.html)
+
