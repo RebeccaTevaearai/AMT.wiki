@@ -16,7 +16,7 @@ GlassFish 6.2
 
 Arguments :
 
-1. Recommendé par Eclipse et Oracle
+1. Recommandé par Eclipse et Oracle
 2. Nom de poissons
 3. Open source
 
