@@ -2,13 +2,23 @@
 
 Jakarta
 
+Arguments : 
+
+1. Libre et open source
+
 ## IDE
 
 Eclipse
 
 ## Serveur
 
-TODO
+GlassFish 6.2
+
+Arguments :
+
+1. Recommendé par Eclipse et Oracle
+2. Nom de poissons
+3. Open source
 
 ## Base de données
 
