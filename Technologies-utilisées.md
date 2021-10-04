@@ -1,6 +1,10 @@
+## Language de programmation
+
+Jakarta
+
 ## IDE
 
-Inteliji
+Eclipse
 
 ## Serveur
 
