@@ -12,6 +12,6 @@ IceScrum est utilisé pour la gestion agile du projet. Il regroupe le backlog et
 <br/>
 
 # Github
-Github est l'outil de collaboration pour le développement du code. Il nous permet de développer chacun de son côté, tout en ayant une vue globale de ce qui est fait et a faire.
+Github est l'outil de collaboration pour le développement du code. Il nous permet de développer chacun de son côté, tout en travaillant sur le même dépôt.
 
 
