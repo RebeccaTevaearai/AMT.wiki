@@ -15,6 +15,7 @@ GlassFish 6.2
 1. Recommandé par Eclipse et Oracle
 2. Nom de poissons
 3. Open source
+4. Supporte plus d'API que Tomcat
 
 https://docs.oracle.com/cd/E26576_01/doc.312/e24937/basic-features.htm#GSQSG00010
 
