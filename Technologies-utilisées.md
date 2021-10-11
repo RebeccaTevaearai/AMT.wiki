@@ -20,7 +20,7 @@ https://docs.oracle.com/cd/E26576_01/doc.312/e24937/basic-features.htm#GSQSG0001
 
 ## Base de données
 
-TODO
+Java database, inclus dans glassfish.
 
 ## Système d'exploitation
 
