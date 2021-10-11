@@ -1,1 +1,1 @@
-# optic 2000
+Application web de e-commerce pour la vente de produits de pêche.
