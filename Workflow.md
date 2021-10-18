@@ -1,4 +1,4 @@
-Le workflow de ce projet est fortement inspiré de [Git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) et du [trunk-based](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development) development.
+Le workflow de ce projet est fortement inspiré de [Git-flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
 ## Branche main
 Cette branche contient les versions principales du projet. 
