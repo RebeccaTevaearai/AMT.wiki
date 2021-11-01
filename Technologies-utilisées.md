@@ -6,7 +6,7 @@ Jakarta
 
 ## IDE
 
-Eclipse
+Intellij
 
 ## Serveur
 
