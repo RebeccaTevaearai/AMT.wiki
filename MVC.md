@@ -13,5 +13,5 @@ Les views gèrent tous ce qui est en liens avec l'affichage.
 Ce sont le fichier jsp dans le dossier src/main/webapp. 
 
 ## Controller
-Fait le liens entre le model et la view.
+Fait le liens entre le model et la view. Les controllers étendent HttpServlet.
 Tous les controller ce trouve dans le package "ControllerServlet"
