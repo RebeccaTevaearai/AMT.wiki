@@ -4,7 +4,7 @@
 C'est ici que sont fait les requêtes SQL. Elle cherche les données demandée et les retournent au controller.
 Tous les model ce trouve dans le package "Model".
 
-### Data
+### Data (ORM)
 Sont les classes de données. Leurs champs sont identiques aux champs des tables de la DB.
 Toutes les Data ce trouve dans le package "Data".
 
