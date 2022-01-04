@@ -32,6 +32,7 @@ Les actions suivantes sont effectuées: <br/>
   - L'app est renommée en *pecheur*. </br>
   - Une release est publiée sur le repo. </br>
   - L'app est déployée sur AWS. </br>
+Fichier: release.yml
 
 
 
