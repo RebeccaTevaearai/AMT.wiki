@@ -31,7 +31,8 @@ Les actions suivantes sont effectuées: <br/>
   - Le numéro de version de l'app est incrémenté selon le label ajouté à la PR, puis il est ajouté au footer de l'app. <br/>
   - L'app est renommée en *pecheur*. </br>
   - Une release est publiée sur le repo. </br>
-  - L'app est déployée sur AWS. </br>
+  - L'app est déployée sur AWS. </br></br>
+
 Fichier: release.yml
 
 
