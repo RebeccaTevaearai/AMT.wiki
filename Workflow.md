@@ -25,7 +25,7 @@ Fichier: codeql-analysis.yml <br/>
 
 - **Déploiement**<br/>
 Deux actions de déploiement manuelle vers AWS sont disponibles, une pour la branche *main* et une pour la branche *develop*.<br/>
-Elles se lancent depuis l'onglet *Actions* du repo, et pour l'action sur la branche *main* il faut faire attention a bien choisir la branche voulue.</br>
+Elles se lancent depuis l'onglet *Actions* du repo, et pour l'action sur la branche *main* il faut faire attention à bien choisir la branche voulue. </br>
 Il y a deux actions, car le nom de l'application n'est pas le même sur ces deux branches.<br/>
 L'action *"Manual deploy to AWS"* est celle pour la branche *develop*, et *"Manual deploy main branch to AWS"* celle pour la branche *main*<br/>
 Fichiers: AWS-manual-deploy.yml et AWS-manual-deploy-main.yml<br/><br/>
