@@ -31,7 +31,3 @@ MariaDB
 Debian 11
 1. La documentation montre que Glassfish fonctionne bien sur Debian.
 2. Dernière version de Debian pour être à jour
-
-## Github actions
-
-[tutoriel de base](https://zellwk.com/blog/understanding-github-actions/)
