@@ -29,5 +29,22 @@ MariaDB
 ## Système d'exploitation
 
 Debian 11
-1. La documentation montre que Glassfish fonctionne bien sur Debian.
+1. La documentation montre que Tomcat fonctionne bien sur Debian.
 2. Dernière version de Debian pour être à jour
+
+## Github actions
+Les actions ci-après on été utilisées dans les différents workflows:
+
+### actions/checkout@v2
+Permet au workflow d'accéder au repo.
+
+### actions/setup-java@v2
+Setup la version de java voulue, ici java 11
+
+### K-Phoen/semver-release-action@master
+Gère automatiquement la numérotation de version grâce aux labels: `major`, `minor`, et `patch`. <br/>
+Nous utilisons l'option `release_strategy: none` pour ne pas créer de release, car cela sera fait plus tard.
+
+### marvinpinto/action-automatic-releases@latest
+Facilite la création de release sur github. <br/>
+Nous utilisons comme tag le numéro de version créé par l'action semver.
