@@ -20,3 +20,7 @@ Exemple:
    - deleteUserAction (supprime un utilisateur)
    - getUserAction (retourne les données d'un utilisateur)
    - getUsersAction (retourne la liste des utilisateurs)
+
+## Javadoc
+Les `@throws` ne sont pas ajouté a la documentation <br/>
+http://www.javapractices.com/topic/TopicAction.do?Id=171
