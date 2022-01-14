@@ -48,3 +48,6 @@ Nous utilisons l'option `release_strategy: none` pour ne pas créer de release, 
 ### marvinpinto/action-automatic-releases@latest
 Facilite la création de release sur github. <br/>
 Nous utilisons comme tag le numéro de version créé par l'action semver.
+
+### JamesIves/github-pages-deploy-action@v4.2.2
+Facilite le déploiement sur les pages github.io.
